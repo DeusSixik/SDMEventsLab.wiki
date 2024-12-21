@@ -41,7 +41,7 @@ After adding the functions, you need to create the [conditions](https://github.c
 builder.addPlayerOnlineCondition(2, ConditionType.EQUALS_LESS).addDayCondition(6, ConditionType.EQUALS_GREATER).addDayCondition(12, ConditionType.EQUALS_LESS)
 ```
 
-Now you should configure the event parameter. **(Optional)**
+Now you should [configure](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/Event-Properties) the event parameter. **(Optional)**
 
 ```js
 builder.addEventProperty(
