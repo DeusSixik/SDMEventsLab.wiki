@@ -12,7 +12,7 @@ EventBuilder.createEventString(eventID, eventType)
 let builder = EventBuilder.createEventString("sdmeventslab:metel_event", EventSide.GLOBAL);
 ```
 
-now you need to add functions to the event.
+now you need to add [functions](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/Event-Functions) to the event.
 
 ```js
 //All mobs that spawn will be replaced with zombies in diamond armor. Also, in the player's circle, all residents will be replaced with zombies.
