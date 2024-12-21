@@ -33,7 +33,7 @@ builder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity)
     })
 ```
 
-After adding the functions, you need to create the conditions for the event to appear. If you don't do them, the event will try to start every day. **(Optional)**
+After adding the functions, you need to create the [conditions](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/Event-Conditions) for the event to appear. If you don't do them, the event will try to start every day. **(Optional)**
 
 ```js
 // if there are 2 or fewer players on the server and the day is 6 but not more than 12
