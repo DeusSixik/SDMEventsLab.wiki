@@ -55,7 +55,7 @@ builder.addEventProperty(
 )
 ```
 
-Now we will add unique rendering effects for the event. **(Optional)**
+Now we will add unique [rendering](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/Event-Render) effects for the event. **(Optional)**
 
 ```js
 builder.addRender(
