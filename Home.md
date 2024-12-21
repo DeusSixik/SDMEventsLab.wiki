@@ -6,3 +6,5 @@ The **SDM Events Lab** mod will allow you to create your own *global* and *local
 
 The mod only supports **KubeJS** so far for writing events. <br>
 Everything written should be placed in **"kubejs/startup_scripts/..."** 
+
+For start see [Event Builder](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/EventBuilder)
