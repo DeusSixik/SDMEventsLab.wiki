@@ -152,3 +152,5 @@ Should I render the logo in the lower left part of the screen (if the logo is en
 propertyBuilder.setRenderTitleInScreenAfterLogo(boolean value)
 propertyBuilder.setRenderTitleInScreenAfterLogo(true)
 ```
+
+# Event Biome Property
