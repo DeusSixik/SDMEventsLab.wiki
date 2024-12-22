@@ -330,12 +330,6 @@ builder.addPlaySoundFunction('kubejs:wither.theme', 'player', 1, 1, FunctionStag
 
 ### addPlaySoundPerTickFunction
 ```js
-/*
-FunctionStage.START,
-FunctionStage.END,
-FunctionStage.TICK
-*/
-
 builder.addPlaySoundPerTickFunction(SoundEvent soundEvent, SoundSource source, float volume, float pitch, int tick)
 ```
 ```js
