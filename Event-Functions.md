@@ -356,14 +356,14 @@ If you suddenly want to implement your own logic for an event, then you can do i
 
 ```js
 
-let functionBuilder = new EventFunctionBuilder();
+let functionBuilder = new EventCustomFunctionBuilder();
 
 builder.addCustomFunction(functionBuilder)
 
 //or 
 
 builder.addCustomFunction(
-    new EventFunctionBuilder()
+    new EventCustomFunctionBuilder()
 )
 ```
 
