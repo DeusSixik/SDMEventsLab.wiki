@@ -155,3 +155,4 @@ propertyBuilder.setRenderTitleInScreenAfterLogo(true)
 
 # Event Biome Property
 # Event Structure Property
+# Event Dimension Property
