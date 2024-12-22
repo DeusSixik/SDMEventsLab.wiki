@@ -262,6 +262,101 @@ builder.addRandomAroundSpawnEntityFunction(5,10,20, EntityType.ZOMBIE, 200, (ent
 })
 ```
 
+### addDropItemFromEntityFunction
+```js
+builder.addDropItemFromEntityFunction(ResourceLocation[] entityTypes, Map<ItemStack, Double> contents)
+```
+```js
+const JavaMap = Java.loadClass("java.util.Map")
+let contents = JavaMap.of(Item.of('minecraft:diamond'), 66.0, Item.of('minecraft:stick'), 90.0)
+
+builder.addDropItemFromEntityFunction(["minecraft:slime"], contents)
+```
+
+### addDropLootTableFromEntityFunction
+```js
+builder.addDropLootTableFromEntityFunction(ResourceLocation[] entityTypes, Map<ResourceLocation, Double> contents)
+```
+```js
+const JavaMap = Java.loadClass("java.util.Map")
+let contents = JavaMap.of("minecraft:chest/dungeon", 66.0)
+
+builder.addDropLootTableFromEntityFunction(["minecraft:slime"], contents)
+```
+
+### addDropItemFromBlockFunction
+```js
+builder.addDropItemFromBlockFunction(ResourceLocation[] blocks, Map<ItemStack, Double> contents)
+```
+```js
+const JavaMap = Java.loadClass("java.util.Map")
+let contents = JavaMap.of(Item.of('minecraft:diamond'), 66.0, Item.of('minecraft:stick'), 90.0)
+
+builder.addDropItemFromBlockFunction(["minecraft:dirt"], contents)
+```
+
+### addDropLootTableFromBlockFunction
+```js
+builder.addDropLootTableFromBlockFunction(ResourceLocation[] blocks, Map<ResourceLocation, Double> contents)
+```
+```js
+const JavaMap = Java.loadClass("java.util.Map")
+let contents = JavaMap.of("minecraft:chest/dungeon", 66.0)
+
+builder.addDropLootTableFromBlockFunction(["minecraft:dirt"], contents)
+```
+
+### addDamageTickFunction
+```js
+builder.addDamageTickFunction(ResourceLocation[] entityTypes, float damage, int damageDelay)
+```
+```js
+builder.addDamageTickFunction(["minecraft:slime"], 10, 60)
+```
+
+### addPlaySoundFunction
+```js
+/*
+FunctionStage.START,
+FunctionStage.END,
+FunctionStage.TICK
+*/
+
+builder.addPlaySoundFunction(SoundEvent soundEvent, SoundSource source, float volume, float pitch, EventFunction.FunctionStage stage)
+```
+```js
+builder.addPlaySoundFunction('kubejs:wither.theme', 'player', 1, 1, FunctionStage.START)
+```
+
+### addPlaySoundPerTickFunction
+```js
+/*
+FunctionStage.START,
+FunctionStage.END,
+FunctionStage.TICK
+*/
+
+builder.addPlaySoundPerTickFunction(SoundEvent soundEvent, SoundSource source, float volume, float pitch, int tick)
+```
+```js
+builder.addPlaySoundPerTickFunction('kubejs:wither.theme', 'player', 1, 1, 600)
+```
+
+### addSendMessageFunction
+```js
+/*
+FunctionStage.START,
+FunctionStage.END,
+FunctionStage.TICK
+*/
+
+builder.addSendMessageFunction(Component[] text, EventFunction.FunctionStage stage)
+```
+```js
+builder.addSendMessageFunction(["Hello world!", "Event started!"], FunctionStage.START)
+```
+
+
 ## addCustomFunction
 If you suddenly want to implement your own logic for an event, then you can do it using a custom function.
 
