@@ -78,8 +78,8 @@ builder.create();
 
 ```js
 let builder = EventBuilder.createEventString("sdmeventslab:metel_event", EventSide.GLOBAL);
-
-builder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity) => {
+let functionBuilder = new EventFunctionBuilder()
+functionBuilder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity) => {
         if(entity.getType() == 'minecraft:zombie') {
             entity.headArmorItem = 'minecraft:diamond_helmet'
             entity.chestArmorItem = 'minecraft:diamond_chestplate'
@@ -93,6 +93,8 @@ builder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity)
         }
         return null;
     })
+
+builder.addFunction(functionBuilder)
 
 builder.addPlayerOnlineCondition(2, ConditionType.EQUALS_LESS).addDayCondition(6, ConditionType.EQUALS_GREATER).addDayCondition(12, ConditionType.EQUALS_LESS)
 
