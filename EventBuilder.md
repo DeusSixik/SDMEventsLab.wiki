@@ -88,8 +88,8 @@ functionBuilder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event,
         }
     }) 
     .addReplaceAroundEntityFunction(10, (entity) => {
-        if(entity.type.equals(EntityType.ZOMBIE)) {
-            return EntityType.VILLAGER;
+        if(entity.type.equals(EntityType.VILLAGER)) {
+            return EntityType.ZOMBIE;
         }
         return null;
     })
