@@ -411,6 +411,21 @@ builder.addPlaySoundFunction(SoundEvent soundEvent, SoundSource source, float vo
 builder.addPlaySoundFunction('kubejs:wither.theme', 'player', 1, 1, FunctionStage.START)
 ```
 
+### addPlaySoundAroundFunction
+> [!NOTE]
+> Plays a sound around the player at the beginning or end of an event
+```js
+/*
+FunctionStage.START,
+FunctionStage.END,
+*/
+
+builder.addPlaySoundAroundFunction(SoundEvent soundEvent, SoundSource source, float volume, float pitch, EventFunction.FunctionStage stage, int zone)
+```
+```js
+builder.addPlaySoundAroundFunction('kubejs:wither.theme', 'player', 1, 1, FunctionStage.START, 20)
+```
+
 ### addPlaySoundPerTickFunction
 > [!NOTE]
 > Periodically plays audio to the player during the event
@@ -419,6 +434,16 @@ builder.addPlaySoundPerTickFunction(SoundEvent soundEvent, SoundSource source, f
 ```
 ```js
 builder.addPlaySoundPerTickFunction('kubejs:wither.theme', 'player', 1, 1, 600)
+```
+
+### addPlaySoundAroundPerTickFunction
+> [!NOTE]
+> Periodically plays audio around the player during the event
+```js
+builder.addPlaySoundAroundPerTickFunction(SoundEvent soundEvent, SoundSource source, float volume, float pitch, int tick, int zone)
+```
+```js
+builder.addPlaySoundAroundPerTickFunction('kubejs:wither.theme', 'player', 1, 1, 600, 20)
 ```
 
 ### addSendMessageFunction
@@ -434,6 +459,18 @@ builder.addSendMessageFunction(Component[] text, EventFunction.FunctionStage sta
 ```
 ```js
 builder.addSendMessageFunction(["Hello world!", "Event started!"], FunctionStage.START)
+```
+
+### addExecuteOnTimeGameFunction
+> [!NOTE]
+> Allows you to perform a function at a specific time
+```js
+builder.addExecuteOnTimeGameFunction(long time, BiConsumer<ServerPlayer, MinecraftServer> consumer)
+```
+```js
+builder.addExecuteOnTimeGameFunction(7500, (player, server) => {
+    player.sendSystemMessage("Hello World!")
+})
 ```
 
 
