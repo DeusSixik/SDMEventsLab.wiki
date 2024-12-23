@@ -9,8 +9,6 @@ functionBuilder
 
 builder.addFunction(functionBuilder)
 
-//or
-
 builder.addFunction(
     new EventFunctionBuilder()
     .method1()
@@ -475,6 +473,18 @@ builder.addExecuteOnTimeGameFunction(7500, (player, server) => {
 })
 ```
 
+### addBlockInteractFunction
+> [!NOTE]
+> Allows you to perform the logic when interacting with the block
+```js
+builder.addBlockInteractFunction(Block[] blocks, TriConsumer<ServerPlayer, BlockPos, BlockState> consumer)
+```
+```js
+builder.addBlockInteractFunction(["minecraft:dirt"], (player, pos, block) => {
+    player.sendSystemMessage("Block interact!")
+})
+```
+
 
 ## addCustomFunction
 > [!NOTE]
@@ -616,5 +626,25 @@ functionBuilder.applyEffectToPlayer((addedPlayer) => {
     console.log("Add something to player")
 }, (removePlayer) => {
     console.log("Remove something from player")
+})
+```
+
+### addBlockInteractEvent
+```js
+functionBuilder.addBlockInteractEvent(Consumer<PlayerInteractEvent.RightClickBlock> consumer)
+```
+```js
+functionBuilder.addBlockInteractEvent((event) => {
+    console.log("Block interaction event")
+})
+```
+
+### addBlockAttackEvent
+```js
+functionBuilder.addBlockAttackEvent(Consumer<PlayerInteractEvent.LeftClickBlock> consumer)
+```
+```js
+functionBuilder.addBlockAttackEvent((event) => {
+    console.log("Block attack event")
 })
 ```
