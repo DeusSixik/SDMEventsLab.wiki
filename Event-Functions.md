@@ -1,5 +1,24 @@
 # Event Functions
 
+```js
+let functionBuilder = new EventFunctionBuilder()
+functionBuilder    
+    .method1()
+    .method2()
+    .method3()
+
+builder.addFunction(functionBuilder)
+```
+
+```js
+builder
+    .method1()
+    .method2()
+    .method3()
+```
+> [!CAUTION]
+> For version 1.x, both formats are supported, but starting from 2.x, only builder
+
 ### addGiveAttributeFunction
 At the start of the event, the player will be given an attribute
 
