@@ -8,6 +8,13 @@ functionBuilder
     .method3()
 
 builder.addFunction(functionBuilder)
+
+builder.addFunction(
+    new EventFunctionBuilder()
+    .method1()
+    .method2()
+    .method3()
+)
 ```
 
 ```js
