@@ -17,7 +17,8 @@ now you need to add [functions](https://github.com/SagaDeoMissTeam/SDMEventsLab/
 ```js
 //All mobs that spawn will be replaced with zombies in diamond armor. Also, in the player's circle, all residents will be replaced with zombies.
 
-builder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity) => {
+let functionBuilder = new EventFunctionBuilder()
+functionBuilder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity) => {
         if(entity.getType() == 'minecraft:zombie') {
             entity.headArmorItem = 'minecraft:diamond_helmet'
             entity.chestArmorItem = 'minecraft:diamond_chestplate'
@@ -31,6 +32,8 @@ builder.addSpawnReplaceWithCustomFunction(EntityType.ZOMBIE, [], (event, entity)
         }
         return null;
     })
+
+builder.addFunction(functionBuilder)
 ```
 
 After adding the functions, you need to create the [conditions](https://github.com/SagaDeoMissTeam/SDMEventsLab/wiki/Event-Conditions) for the event to appear. If you don't do them, the event will try to start every day. **(Optional)**
