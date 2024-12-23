@@ -9,6 +9,8 @@ functionBuilder
 
 builder.addFunction(functionBuilder)
 
+//or
+
 builder.addFunction(
     new EventFunctionBuilder()
     .method1()
