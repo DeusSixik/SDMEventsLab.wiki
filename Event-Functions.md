@@ -17,7 +17,7 @@ builder
     .method3()
 ```
 > [!CAUTION]
-> For version 1.x, both formats are supported, but starting from 2.x, only builder
+> For version 1.x, both formats are supported, but starting from 2.x, only `addFunction`
 
 ### addGiveAttributeFunction
 At the start of the event, the player will be given an attribute
